@@ -4,19 +4,19 @@
 
 | Item | Registro |
 | --- | --- |
-Data	09/12/2026
-Virtualização	VirtualBox
-Máquina de teste	Kali Linux
-Máquina de destino	VM de laboratório
-Rede	Host-only
-Serviços avaliados	FTP, HTTP e SMB — cenários ilustrativos
+Data	|09/12/2026|
+Virtualização	|VirtualBox|
+Máquina de teste	|Kali Linux|
+Máquina de destino|	VM de laboratório|
+Rede	|Host-only|
+Serviços avaliados|	FTP, HTTP e SMB — cenários ilustrativos|
 
 ## Registro por serviço
 
-Serviço	Tentativas	Resultado observado	Evidência no destino	Proteção avaliada
-FTP	Contagem observada	Falha ou autenticação válida	Horário e evento do log	Controle testado
-HTTP	Contagem observada	Falha ou autenticação válida	Horário e evento do log	Controle testado
-SMB	Contagem observada	Falha ou autenticação válida	Horário e evento do log	Controle testado
+|Serviço	|Tentativas	|Resultado observado	|Evidência no destino|	Proteção avaliada|
+|FTP	|Contagem observada	|Falha ou autenticação válida	|Horário e evento do log|	Controle testado|
+|HTTP	|Contagem observada	|Falha ou autenticação válida	|Horário e evento do log|	Controle testado|
+|SMB	|Contagem observada	|Falha ou autenticação válida	|Horário e evento do log|	Controle testado|
 
 ## Análise
 
